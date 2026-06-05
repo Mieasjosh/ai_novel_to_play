@@ -1,0 +1,13 @@
+请将以下小说文本转换为结构化剧本 YAML。输出必须是有效 YAML，且遵循基本剧本结构。
+
+小说文本：
+{{novel_text}}
+
+要求：
+- 生成一个顶层 `script` 节点，包含 `title`、`characters`、`scenes`
+- 每个 `scene` 包含 `id`、`location`、`time`、`description`、`actions`、`dialogue`
+- `dialogue` 为角色对白数组，每个条目包含 `character`、`line`、可选 `emotion`
+- `characters` 列表包含主要角色名和简短简介
+- 保持 YAML 格式干净，可直接加载
+
+返回结果只输出 YAML，不要添加额外解释。
